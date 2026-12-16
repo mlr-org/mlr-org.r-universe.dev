@@ -181,10 +181,12 @@
     },
     {
         "package": "mlr3hf",
-        "url": "https://github.com/mlr-org/mlr3hf"
+        "url": "https://github.com/mlr-org/mlr3hf",
+        "branch": "main"
     },
     {
         "package": "mlr3automl",
-        "url": "https://github.com/mlr-org/mlr3automl"
+        "url": "https://github.com/mlr-org/mlr3automl",
+        "branch": "*release"
     }
 ]
